@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(aws resourcegroupstaggingapi:*)",
+      "Bash(while read:*)",
+      "Bash(do echo:*)",
+      "Bash(1 echo:*)",
+      "Bash(aws ec2:*)",
+      "Bash(aws cloudtrail:*)",
+      "Bash(aws acm:*)",
+      "Bash(aws route53:*)",
+      "Bash(cat:*)"
+    ]
+  }
+}

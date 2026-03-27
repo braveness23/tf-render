@@ -1,0 +1,15 @@
+[
+  {
+    "name": "production-packages",
+    "slug": "production-packages",
+    "slug_perm": "abcdef123456",
+    "namespace": "acme-corp",
+    "description": "Production release packages",
+    "repository_type": "Private",
+    "is_private": true,
+    "index_files": true,
+    "use_vulnerability_scanning": true,
+    "storage_quota_bytes": 10737418240,
+    "cdn_url": "https://dl.cloudsmith.io/public/acme-corp/production-packages"
+  }
+]
